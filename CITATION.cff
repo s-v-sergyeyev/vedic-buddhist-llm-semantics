@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Если вы используете эти материалы, тексты или программные сборки, пожалуйста, цитируйте их следующим образом."
+title: "Семантический анализ философских текстов и архитектура LLM-пайплайнов"
+abstract: "Исследовательский репозиторий: семантический анализ первоисточников ведической и буддийской традиций, история науки и религий, а также инженерные пайплайны и эксперименты по fine-tuning языковых моделей (LLM)."
+authors:
+  - family-names: "Sergyeyev"
+    given-names: "Sergii"
+    affiliation: "Independent Researcher (Vedic & LLM Semantics Lab)" 
+    orcid: "https://orcid.org/0000-0002-3536-0781"
+keywords:
+  - "semantic analysis"
+  - "Vedic philosophy"
+  - "Buddhist studies"
+  - "history of science"
+  - "LLM"
+  - "fine-tuning"
+license: MIT
